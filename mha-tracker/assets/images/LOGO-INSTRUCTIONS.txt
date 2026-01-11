@@ -1,0 +1,65 @@
+MHA TRACKER THEME - LOGO INSTRUCTIONS
+======================================
+
+To add your MHA Tracker logo to this theme, you have two options:
+
+OPTION 1: UPLOAD LOGO FILE (Recommended if you have the logo as a file)
+------------------------------------------------------------------------
+1. Save your logo image with the filename: mha-logo.png
+2. Upload it to this directory: /wp-content/themes/mha-tracker/assets/images/
+3. The logo should be approximately 300-400px wide and 60-100px tall for best display
+4. Supported formats: PNG (recommended for transparency), JPG, or SVG
+
+OPTION 2: USE WORDPRESS CUSTOMIZER (Recommended for most users)
+----------------------------------------------------------------
+1. Log into your WordPress admin panel
+2. Go to: Appearance > Customize
+3. Click on: Site Identity
+4. Click the "Select Logo" button
+5. Upload your logo image (the one you provided in the design session)
+6. Adjust the logo size if needed
+7. Click "Publish" to save your changes
+
+LOGO SPECIFICATIONS
+-------------------
+- Recommended width: 300-400px
+- Recommended height: 60-100px
+- Format: PNG with transparent background (preferred) or JPG
+- Maximum file size: 500KB recommended for fast loading
+
+YOUR LOGO
+---------
+You provided a logo image with:
+- Navy blue background (#1a2944)
+- White MHA text with house icon
+- Light blue "TRACKER" text in a gradient bar
+- Square/rectangular format
+
+To extract this logo from the image you shared:
+1. Save the logo image from your original file
+2. If needed, crop it to remove any extra whitespace
+3. Save as PNG format
+4. Upload using one of the methods above
+
+TROUBLESHOOTING
+--------------
+If your logo doesn't appear:
+1. Clear your browser cache (Ctrl+Shift+R or Cmd+Shift+R)
+2. Make sure the file is named exactly: mha-logo.png
+3. Check file permissions (should be 644)
+4. Try using Option 2 (WordPress Customizer) instead
+
+If your logo appears too large or small:
+1. Go to: Appearance > Customize > Site Identity
+2. Adjust the logo width slider
+3. Or edit the image file to be the recommended size
+
+NEED HELP?
+----------
+If you need assistance with the logo:
+1. Check the README.md file in the theme root directory
+2. Contact your web developer
+3. Refer to WordPress documentation: https://wordpress.org/support/
+
+Note: The header.php file is already configured to display your logo. Once you upload
+the file or set it in the Customizer, it will automatically appear in your site header.
